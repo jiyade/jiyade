@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 👋 Hi, I’m Jiyad  <br>💻 Full Stack Developer | JavaScript, React, Node.js  <br>🎨 Focused on building clean, user-friendly frontend interfaces  <br>🚀 Exploring Next.js & TypeScript  <br>🤝 Open to collaboration and contributing to open-source projects  <br>📍 Based in India
 
 
